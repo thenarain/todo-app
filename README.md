@@ -2,6 +2,10 @@
 
 A simple, elegant todo list application built with vanilla JavaScript, HTML, and CSS. Manage your tasks efficiently with a clean, dark-themed interface.
 
+## Live Demo
+
+[View Live TODO-APP](https://thenarain.github.io/todo-app/)
+
 ## Features
 
 - **Add Tasks** - Quickly add new tasks with a text input field
